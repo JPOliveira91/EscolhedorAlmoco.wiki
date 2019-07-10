@@ -1,7 +1,7 @@
 Segue passos para montar ambiente:
 
-01 - Baixar os arquivos do repositório
-02 - Buildar a Solution
-03 - Criar Banco de Dados Escolhedor de almoço no SQL Server
-04 - Executar os scripts existentes
-05 - Criar site no IIS
+1. Baixar os arquivos do repositório
+2. Buildar a Solution
+3. Criar Banco de Dados Escolhedor de almoço no SQL Server
+4. Executar os scripts existentes
+5. Criar site no IIS
